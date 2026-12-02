@@ -1,0 +1,46 @@
+SSK-Extensions - Disclaimer / Haftungsausschluss
+=================================================
+
+ENGLISH
+
+This extension is free software under the GNU General Public License version 2
+or later (see LICENSE.txt). It is provided "as is", WITHOUT ANY WARRANTY, to the
+extent permitted by applicable law (GPL v2, sections 11 and 12).
+
+Downloading and using our extensions is additionally subject to our License
+Agreement and Disclaimer:
+https://ssk-extensions.de/en/license-and-liability
+
+These terms do not restrict your rights under the GPL. Liability that cannot be
+excluded by law (e.g. for intent, gross negligence, injury to life, body or
+health, or under the German Product Liability Act) remains unaffected.
+
+Please back up your website before installing or updating any extension.
+
+Security issues: https://ssk-extensions.de/en/security
+
+
+DEUTSCH
+
+Diese Erweiterung ist freie Software unter der GNU General Public License
+Version 2 oder später (siehe LICENSE.txt). Sie wird überlassen, wie sie ist,
+OHNE JEDE GEWÄHRLEISTUNG, soweit gesetzlich zulässig (GPL v2, Abschnitte 11
+und 12).
+
+Für Download und Nutzung unserer Erweiterungen gelten zusätzlich unsere
+Lizenzvereinbarung und unser Haftungsausschluss:
+https://ssk-extensions.de/lizenz-und-haftung
+
+Diese Bedingungen schränken Deine Rechte aus der GPL nicht ein. Eine gesetzlich
+nicht ausschließbare Haftung (z. B. bei Vorsatz, grober Fahrlässigkeit, Verletzung
+von Leben, Körper oder Gesundheit oder nach dem Produkthaftungsgesetz) bleibt
+unberührt.
+
+Bitte sichere Deine Website, bevor Du eine Erweiterung installierst oder
+aktualisierst.
+
+Sicherheitslücken melden: https://ssk-extensions.de/sicherheit
+
+
+SSK-Extensions (Schule für mittelalterlichen Schwertschaukampf UG)
+https://ssk-extensions.de

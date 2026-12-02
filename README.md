@@ -153,7 +153,7 @@ Copyright (C) 2026 SSK-Extensions (Schule für mittelalterlichen Schwertschaukam
 
 This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version. See [LICENSE.txt](LICENSE.txt).
 
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. Downloads from ssk-extensions.de are additionally subject to our [License Agreement and Disclaimer](https://ssk-extensions.de/en/license-and-liability) - see [DISCLAIMER.txt](DISCLAIMER.txt). Please back up your website before installing or updating. Security issues: https://ssk-extensions.de/en/security
 
 ## Credits
 

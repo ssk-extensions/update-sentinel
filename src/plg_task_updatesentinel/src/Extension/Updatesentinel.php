@@ -23,7 +23,8 @@ namespace SskExtensions\Plugin\Task\Updatesentinel\Extension;
 use Joomla\CMS\Component\ComponentHelper;
 use Joomla\CMS\Extension\ExtensionHelper;
 use Joomla\CMS\Language\Language;
-use Joomla\CMS\Language\LanguageFactoryAwareTrait;
+use Joomla\CMS\Factory;
+use Joomla\CMS\Language\LanguageFactoryInterface;
 use Joomla\CMS\Language\Text;
 use Joomla\CMS\Mail\Exception\MailDisabledException;
 use Joomla\CMS\Mail\MailerFactoryAwareTrait;
@@ -47,7 +48,22 @@ final class Updatesentinel extends CMSPlugin implements SubscriberInterface
     use DatabaseAwareTrait;
     use TaskPluginTrait;
     use MailerFactoryAwareTrait;
-    use LanguageFactoryAwareTrait;
+
+    /**
+     * Language factory for the mail language. Joomla 5.4 has no LanguageFactoryAwareTrait (only Joomla 6),
+     * so the factory is kept here; the interface itself exists since Joomla 4.
+     */
+    private ?LanguageFactoryInterface $languageFactory = null;
+
+    public function setLanguageFactory(LanguageFactoryInterface $factory): void
+    {
+        $this->languageFactory = $factory;
+    }
+
+    private function getLanguageFactory(): LanguageFactoryInterface
+    {
+        return $this->languageFactory ?? Factory::getContainer()->get(LanguageFactoryInterface::class);
+    }
 
     /** Key for "Joomla core" in the exclusion list. */
     public const CORE_KEY = 'core';

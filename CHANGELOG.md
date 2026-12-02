@@ -3,6 +3,14 @@
 All notable changes to Update Sentinel are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-03
+
+### Fixed
+- Joomla 5.4: scheduled tasks stopped with a fatal error ("LanguageFactoryAwareTrait not found") as soon as Update Sentinel was installed - this trait exists only in Joomla 6. Update Sentinel now works the same on Joomla 5.4 and 6.
+
+### Added
+- DISCLAIMER.txt with a reference to the license and liability terms.
+
 ## [1.0.1] - 2026-12-02
 
 ### Added
