@@ -1,0 +1,5 @@
+{
+  "name": "Update Sentinel",
+  "slug": "update-sentinel",
+  "summary": "Scheduled task that e-mails a report as long as updates for Joomla or any extension are pending."
+}

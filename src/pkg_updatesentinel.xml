@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" method="upgrade">
+	<name>Update Sentinel</name>
+	<packagename>updatesentinel</packagename>
+	<author>SSK-Extensions (Schule für mittelalterlichen Schwertschaukampf UG)</author>
+	<authorUrl>https://ssk-extensions.de</authorUrl>
+	<creationDate>2026-12-02</creationDate>
+	<copyright>(C) 2026 SSK-Extensions (Schule für mittelalterlichen Schwertschaukampf UG)</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<version>1.0.1</version>
+	<description>Update Sentinel: a scheduled task that refreshes all update sites (Joomla core and every extension) and e-mails a report as long as updates are pending. Configure it under System → Scheduled Tasks → "Update Sentinel".</description>
+	<targetplatform name="joomla" version="(5|6)\..*" />
+	<php_minimum>8.1</php_minimum>
+	<scriptfile>script.php</scriptfile>
+	<blockChildUninstall>true</blockChildUninstall>
+	<changelogurl>https://ssk-extensions.de/updates/pkg_updatesentinel-changelog.xml</changelogurl>
+	<files>
+		<file type="plugin" id="updatesentinel" group="task">plg_task_updatesentinel.zip</file>
+	</files>
+	<updateservers>
+		<server type="extension" priority="1" name="Update Sentinel (SSK-Extensions)">https://ssk-extensions.de/updates/pkg_updatesentinel.xml</server>
+	</updateservers>
+</extension>

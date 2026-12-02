@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+	<fields name="params">
+		<fieldset name="task_params">
+			<field
+				name="recipients"
+				type="text"
+				label="PLG_TASK_UPDATESENTINEL_RECIPIENTS_LBL"
+				description="PLG_TASK_UPDATESENTINEL_RECIPIENTS_DESC"
+				hint="admin@example.org, second@example.org"
+				default=""
+				filter="string"
+			/>
+			<field
+				name="excluded_extensions"
+				type="updatesentinelextensions"
+				addfieldprefix="SskExtensions\Plugin\Task\Updatesentinel\Field"
+				label="PLG_TASK_UPDATESENTINEL_EXCLUDED_LBL"
+				description="PLG_TASK_UPDATESENTINEL_EXCLUDED_DESC"
+				multiple="true"
+				layout="joomla.form.field.list-fancy-select"
+				default=""
+			/>
+			<field
+				name="excluded_versions"
+				type="textarea"
+				label="PLG_TASK_UPDATESENTINEL_EXCLUDED_VERSIONS_LBL"
+				description="PLG_TASK_UPDATESENTINEL_EXCLUDED_VERSIONS_DESC"
+				hint="com_example:2.5.1"
+				rows="3"
+				default=""
+				filter="string"
+			/>
+			<field
+				name="send_when_current"
+				type="radio"
+				label="PLG_TASK_UPDATESENTINEL_SEND_WHEN_CURRENT_LBL"
+				description="PLG_TASK_UPDATESENTINEL_SEND_WHEN_CURRENT_DESC"
+				layout="joomla.form.field.radio.switcher"
+				default="0"
+				filter="integer"
+				>
+				<option value="0">JNO</option>
+				<option value="1">JYES</option>
+			</field>
+			<field
+				name="subject_prefix"
+				type="text"
+				label="PLG_TASK_UPDATESENTINEL_SUBJECT_PREFIX_LBL"
+				description="PLG_TASK_UPDATESENTINEL_SUBJECT_PREFIX_DESC"
+				default=""
+				filter="string"
+			/>
+			<field
+				name="site_url"
+				type="url"
+				label="PLG_TASK_UPDATESENTINEL_SITE_URL_LBL"
+				description="PLG_TASK_UPDATESENTINEL_SITE_URL_DESC"
+				hint="https://www.example.org/"
+				default=""
+				filter="url"
+				validate="url"
+			/>
+			<field
+				name="mail_language"
+				type="language"
+				client="administrator"
+				label="PLG_TASK_UPDATESENTINEL_MAIL_LANGUAGE_LBL"
+				description="PLG_TASK_UPDATESENTINEL_MAIL_LANGUAGE_DESC"
+				default=""
+				>
+				<option value="">PLG_TASK_UPDATESENTINEL_MAIL_LANGUAGE_DEFAULT</option>
+			</field>
+			<field
+				name="high_priority"
+				type="radio"
+				label="PLG_TASK_UPDATESENTINEL_HIGH_PRIORITY_LBL"
+				description="PLG_TASK_UPDATESENTINEL_HIGH_PRIORITY_DESC"
+				layout="joomla.form.field.radio.switcher"
+				default="0"
+				filter="integer"
+				>
+				<option value="0">JNO</option>
+				<option value="1">JYES</option>
+			</field>
+			<field
+				name="signature"
+				type="textarea"
+				label="PLG_TASK_UPDATESENTINEL_SIGNATURE_LBL"
+				description="PLG_TASK_UPDATESENTINEL_SIGNATURE_DESC"
+				rows="5"
+				default=""
+				filter="raw"
+			/>
+		</fieldset>
+	</fields>
+</form>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="task" method="upgrade">
+	<name>plg_task_updatesentinel</name>
+	<author>SSK-Extensions (Schule für mittelalterlichen Schwertschaukampf UG)</author>
+	<authorUrl>https://ssk-extensions.de</authorUrl>
+	<creationDate>2026-12-02</creationDate>
+	<copyright>(C) 2026 SSK-Extensions (Schule für mittelalterlichen Schwertschaukampf UG)</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<version>1.0.1</version>
+	<description>PLG_TASK_UPDATESENTINEL_XML_DESCRIPTION</description>
+	<namespace path="src">SskExtensions\Plugin\Task\Updatesentinel</namespace>
+	<files>
+		<folder plugin="updatesentinel">services</folder>
+		<folder>forms</folder>
+		<folder>language</folder>
+		<folder>src</folder>
+	</files>
+	<languages>
+		<language tag="en-GB">language/en-GB/plg_task_updatesentinel.ini</language>
+		<language tag="en-GB">language/en-GB/plg_task_updatesentinel.sys.ini</language>
+		<language tag="de-DE">language/de-DE/plg_task_updatesentinel.ini</language>
+		<language tag="de-DE">language/de-DE/plg_task_updatesentinel.sys.ini</language>
+	</languages>
+</extension>
