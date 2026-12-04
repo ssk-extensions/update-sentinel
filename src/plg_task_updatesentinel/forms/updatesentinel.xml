@@ -3,6 +3,13 @@
 	<fields name="params">
 		<fieldset name="task_params">
 			<field
+				name="usage"
+				type="note"
+				class="alert alert-info"
+				label="PLG_TASK_UPDATESENTINEL_USAGE_LABEL"
+				description="PLG_TASK_UPDATESENTINEL_USAGE_DESC"
+			/>
+			<field
 				name="recipients"
 				type="text"
 				label="PLG_TASK_UPDATESENTINEL_RECIPIENTS_LBL"

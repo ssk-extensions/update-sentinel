@@ -3,6 +3,12 @@
 All notable changes to Update Sentinel are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.3] - 2026-12-05
+
+### Changed
+- Backend help texts rewritten: step-by-step instructions, complete examples to copy, every option explained with default value and range (English and German).
+- New instruction box at the top of the task parameters, including the UTC trap for the execution time (summer/winter time).
+
 ## [1.0.2] - 2026-12-03
 
 ### Fixed
